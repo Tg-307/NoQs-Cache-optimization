@@ -1,0 +1,215 @@
+2026-12-17 14:35:14,513 {"stage": "lock_wait", "elapsed_ms": 0.001762}
+2026-12-17 14:35:14,514 {"stage": "cache_lookup", "elapsed_ms": 0.002704, "result": "MISS"}
+2026-12-17 14:35:14,523 {"stage": "database_read", "elapsed_ms": 8.836323}
+2026-12-17 14:35:14,524 {"stage": "cache_fill", "elapsed_ms": 0.004306, "ttl_seconds": 1}
+2026-12-17 14:35:14,525 {"stage": "request_to_response", "elapsed_ms": 15.982737, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,526 {"stage": "lock_wait", "elapsed_ms": 12.308072}
+2026-12-17 14:35:14,526 {"stage": "cache_lookup", "elapsed_ms": 0.002234, "result": "HIT"}
+2026-12-17 14:35:14,526 {"stage": "request_to_response", "elapsed_ms": 16.288806, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,527 {"stage": "lock_wait", "elapsed_ms": 10.812814}
+2026-12-17 14:35:14,527 {"stage": "cache_lookup", "elapsed_ms": 0.001913, "result": "HIT"}
+2026-12-17 14:35:14,527 {"stage": "lock_wait", "elapsed_ms": 7.255226}
+2026-12-17 14:35:14,527 {"stage": "cache_lookup", "elapsed_ms": 0.001062, "result": "HIT"}
+2026-12-17 14:35:14,528 {"stage": "request_to_response", "elapsed_ms": 9.04039, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,528 {"stage": "request_to_response", "elapsed_ms": 13.499724, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,528 {"stage": "lock_wait", "elapsed_ms": 6.76497}
+2026-12-17 14:35:14,528 {"stage": "cache_lookup", "elapsed_ms": 0.001081, "result": "HIT"}
+2026-12-17 14:35:14,529 {"stage": "request_to_response", "elapsed_ms": 15.543645, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,529 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,530 {"stage": "lock_wait", "elapsed_ms": 8.530013}
+2026-12-17 14:35:14,530 {"stage": "cache_lookup", "elapsed_ms": 0.001302, "result": "HIT"}
+2026-12-17 14:35:14,530 {"stage": "lock_wait", "elapsed_ms": 7.659404}
+2026-12-17 14:35:14,530 {"stage": "cache_lookup", "elapsed_ms": 0.001002, "result": "HIT"}
+2026-12-17 14:35:14,531 {"stage": "request_to_response", "elapsed_ms": 10.021334, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,531 {"stage": "lock_wait", "elapsed_ms": 8.203902}
+2026-12-17 14:35:14,531 {"stage": "cache_lookup", "elapsed_ms": 0.001212, "result": "HIT"}
+2026-12-17 14:35:14,532 {"stage": "lock_wait", "elapsed_ms": 8.678696}
+2026-12-17 14:35:14,532 {"stage": "cache_lookup", "elapsed_ms": 0.001092, "result": "HIT"}
+2026-12-17 14:35:14,532 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,533 {"stage": "lock_wait", "elapsed_ms": 9.462455}
+2026-12-17 14:35:14,533 {"stage": "cache_lookup", "elapsed_ms": 0.001492, "result": "HIT"}
+2026-12-17 14:35:14,533 {"stage": "request_to_response", "elapsed_ms": 25.981522, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,534 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,535 {"stage": "request_to_response", "elapsed_ms": 14.70185, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,535 {"stage": "lock_wait", "elapsed_ms": 9.154557}
+2026-12-17 14:35:14,535 {"stage": "request_to_response", "elapsed_ms": 12.979857, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,535 {"stage": "request_to_response", "elapsed_ms": 23.254047, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,536 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,539 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,540 {"stage": "cache_lookup", "elapsed_ms": 0.001312, "result": "HIT"}
+2026-12-17 14:35:14,541 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,543 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,545 {"stage": "lock_wait", "elapsed_ms": 17.263201}
+2026-12-17 14:35:14,545 {"stage": "request_to_response", "elapsed_ms": 20.893477, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,546 {"stage": "cache_lookup", "elapsed_ms": 0.001392, "result": "HIT"}
+2026-12-17 14:35:14,546 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,547 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,550 {"stage": "lock_wait", "elapsed_ms": 8.992287}
+2026-12-17 14:35:14,550 {"stage": "cache_lookup", "elapsed_ms": 0.001522, "result": "HIT"}
+2026-12-17 14:35:14,550 {"stage": "request_to_response", "elapsed_ms": 24.765778, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,550 {"stage": "lock_wait", "elapsed_ms": 5.758616}
+2026-12-17 14:35:14,551 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,551 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,552 {"stage": "request_to_response", "elapsed_ms": 13.399893, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,552 {"stage": "cache_lookup", "elapsed_ms": 0.001251, "result": "HIT"}
+2026-12-17 14:35:14,558 {"stage": "lock_wait", "elapsed_ms": 12.248722}
+2026-12-17 14:35:14,558 {"stage": "cache_lookup", "elapsed_ms": 0.000971, "result": "HIT"}
+2026-12-17 14:35:14,559 {"stage": "request_to_response", "elapsed_ms": 14.373201, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,560 {"stage": "lock_wait", "elapsed_ms": 9.691459}
+2026-12-17 14:35:14,560 {"stage": "cache_lookup", "elapsed_ms": 0.001101, "result": "HIT"}
+2026-12-17 14:35:14,560 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,561 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,562 {"stage": "request_to_response", "elapsed_ms": 17.941791, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,562 {"stage": "lock_wait", "elapsed_ms": 8.749562}
+2026-12-17 14:35:14,562 {"stage": "cache_lookup", "elapsed_ms": 0.001111, "result": "HIT"}
+2026-12-17 14:35:14,562 {"stage": "request_to_response", "elapsed_ms": 10.526715, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,563 {"stage": "request_to_response", "elapsed_ms": 15.008562, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,563 {"stage": "lock_wait", "elapsed_ms": 7.089436}
+2026-12-17 14:35:14,564 {"stage": "cache_lookup", "elapsed_ms": 0.001162, "result": "HIT"}
+2026-12-17 14:35:14,565 {"stage": "request_to_response", "elapsed_ms": 14.780238, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,566 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,567 {"stage": "lock_wait", "elapsed_ms": 10.562337}
+2026-12-17 14:35:14,567 {"stage": "cache_lookup", "elapsed_ms": 0.000972, "result": "HIT"}
+2026-12-17 14:35:14,568 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,569 {"stage": "request_to_response", "elapsed_ms": 15.444567, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,569 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,570 {"stage": "lock_wait", "elapsed_ms": 13.140944}
+2026-12-17 14:35:14,570 {"stage": "cache_lookup", "elapsed_ms": 0.001112, "result": "HIT"}
+2026-12-17 14:35:14,571 {"stage": "request_to_response", "elapsed_ms": 16.847346, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,571 {"stage": "lock_wait", "elapsed_ms": 14.022489}
+2026-12-17 14:35:14,571 {"stage": "cache_lookup", "elapsed_ms": 0.001021, "result": "HIT"}
+2026-12-17 14:35:14,577 {"stage": "lock_wait", "elapsed_ms": 17.728761}
+2026-12-17 14:35:14,577 {"stage": "cache_lookup", "elapsed_ms": 0.002634, "result": "HIT"}
+2026-12-17 14:35:14,579 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,580 {"stage": "request_to_response", "elapsed_ms": 27.632739, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,581 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,582 {"stage": "lock_wait", "elapsed_ms": 22.333593}
+2026-12-17 14:35:14,582 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,584 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,585 {"stage": "cache_lookup", "elapsed_ms": 0.001433, "result": "HIT"}
+2026-12-17 14:35:14,586 {"stage": "request_to_response", "elapsed_ms": 28.110247, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,587 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,589 {"stage": "request_to_response", "elapsed_ms": 31.045829, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,589 {"stage": "lock_wait", "elapsed_ms": 23.44234}
+2026-12-17 14:35:14,591 {"stage": "cache_lookup", "elapsed_ms": 0.001493, "result": "HIT"}
+2026-12-17 14:35:14,592 {"stage": "lock_wait", "elapsed_ms": 8.872207}
+2026-12-17 14:35:14,592 {"stage": "cache_lookup", "elapsed_ms": 0.001091, "result": "HIT"}
+2026-12-17 14:35:14,592 {"stage": "lock_wait", "elapsed_ms": 7.241666}
+2026-12-17 14:35:14,593 {"stage": "cache_lookup", "elapsed_ms": 0.001002, "result": "HIT"}
+2026-12-17 14:35:14,593 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,593 {"stage": "lock_wait", "elapsed_ms": 6.534223}
+2026-12-17 14:35:14,593 {"stage": "cache_lookup", "elapsed_ms": 0.001011, "result": "HIT"}
+2026-12-17 14:35:14,594 {"stage": "request_to_response", "elapsed_ms": 8.891967, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,594 {"stage": "lock_wait", "elapsed_ms": 7.05765}
+2026-12-17 14:35:14,594 {"stage": "cache_lookup", "elapsed_ms": 0.001012, "result": "HIT"}
+2026-12-17 14:35:14,595 {"stage": "request_to_response", "elapsed_ms": 8.352365, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,595 {"stage": "request_to_response", "elapsed_ms": 30.813009, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,595 {"stage": "lock_wait", "elapsed_ms": 8.158935}
+2026-12-17 14:35:14,595 {"stage": "cache_lookup", "elapsed_ms": 0.000901, "result": "HIT"}
+2026-12-17 14:35:14,595 {"stage": "request_to_response", "elapsed_ms": 19.125961, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,596 {"stage": "request_to_response", "elapsed_ms": 13.337229, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,597 {"stage": "request_to_response", "elapsed_ms": 12.365037, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,597 {"stage": "lock_wait", "elapsed_ms": 4.779485}
+2026-12-17 14:35:14,598 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,599 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,600 {"stage": "cache_lookup", "elapsed_ms": 0.001462, "result": "HIT"}
+2026-12-17 14:35:14,604 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,605 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,606 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,606 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,606 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,607 {"stage": "lock_wait", "elapsed_ms": 10.41134}
+2026-12-17 14:35:14,608 {"stage": "request_to_response", "elapsed_ms": 18.439849, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,611 {"stage": "cache_lookup", "elapsed_ms": 0.002043, "result": "HIT"}
+2026-12-17 14:35:14,613 {"stage": "request_to_response", "elapsed_ms": 19.131659, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,614 {"stage": "lock_wait", "elapsed_ms": 15.659079}
+2026-12-17 14:35:14,614 {"stage": "cache_lookup", "elapsed_ms": 0.001443, "result": "HIT"}
+2026-12-17 14:35:14,615 {"stage": "lock_wait", "elapsed_ms": 9.490547}
+2026-12-17 14:35:14,619 {"stage": "cache_lookup", "elapsed_ms": 0.001713, "result": "HIT"}
+2026-12-17 14:35:14,619 {"stage": "request_to_response", "elapsed_ms": 27.948087, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,620 {"stage": "request_to_response", "elapsed_ms": 21.278808, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,619 {"stage": "lock_wait", "elapsed_ms": 13.486323}
+2026-12-17 14:35:14,621 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,621 {"stage": "cache_lookup", "elapsed_ms": 0.001963, "result": "HIT"}
+2026-12-17 14:35:14,621 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,623 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,624 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,625 {"stage": "lock_wait", "elapsed_ms": 17.794299}
+2026-12-17 14:35:14,625 {"stage": "request_to_response", "elapsed_ms": 20.067386, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,625 {"stage": "cache_lookup", "elapsed_ms": 0.001332, "result": "HIT"}
+2026-12-17 14:35:14,628 {"stage": "lock_wait", "elapsed_ms": 17.485425}
+2026-12-17 14:35:14,628 {"stage": "cache_lookup", "elapsed_ms": 0.001172, "result": "HIT"}
+2026-12-17 14:35:14,628 {"stage": "request_to_response", "elapsed_ms": 19.716628, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,628 {"stage": "lock_wait", "elapsed_ms": 17.409721}
+2026-12-17 14:35:14,628 {"stage": "cache_lookup", "elapsed_ms": 0.001121, "result": "HIT"}
+2026-12-17 14:35:14,629 {"stage": "request_to_response", "elapsed_ms": 22.881696, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,630 {"stage": "lock_wait", "elapsed_ms": 14.399776}
+2026-12-17 14:35:14,630 {"stage": "cache_lookup", "elapsed_ms": 0.002163, "result": "HIT"}
+2026-12-17 14:35:14,630 {"stage": "request_to_response", "elapsed_ms": 20.630963, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,632 {"stage": "request_to_response", "elapsed_ms": 17.970273, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,632 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,632 {"stage": "lock_wait", "elapsed_ms": 13.231175}
+2026-12-17 14:35:14,632 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,634 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,634 {"stage": "cache_lookup", "elapsed_ms": 0.001903, "result": "HIT"}
+2026-12-17 14:35:14,634 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,635 {"stage": "request_to_response", "elapsed_ms": 24.191124, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,636 {"stage": "lock_wait", "elapsed_ms": 13.455086}
+2026-12-17 14:35:14,636 {"stage": "cache_lookup", "elapsed_ms": 0.001041, "result": "HIT"}
+2026-12-17 14:35:14,636 {"stage": "request_to_response", "elapsed_ms": 21.638018, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,636 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,637 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,638 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+.2026-12-17 14:35:14,642 {"stage": "lock_wait", "elapsed_ms": 0.000561}
+2026-12-17 14:35:14,642 {"stage": "cache_lookup", "elapsed_ms": 0.001392, "result": "MISS"}
+2026-12-17 14:35:14,642 {"stage": "database_read", "elapsed_ms": 0.333131}
+2026-12-17 14:35:14,642 {"stage": "cache_fill", "elapsed_ms": 0.002203, "ttl_seconds": 1}
+2026-12-17 14:35:14,643 {"stage": "request_to_response", "elapsed_ms": 0.994961, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,644 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:14,645 {"stage": "lock_wait", "elapsed_ms": 0.000711}
+2026-12-17 14:35:14,645 {"stage": "cache_lookup", "elapsed_ms": 0.001011, "result": "HIT"}
+2026-12-17 14:35:14,646 {"stage": "request_to_response", "elapsed_ms": 0.616822, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:14,651 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:15,703 {"stage": "lock_wait", "elapsed_ms": 0.001162}
+2026-12-17 14:35:15,703 {"stage": "cache_lookup", "elapsed_ms": 0.001903, "result": "MISS"}
+2026-12-17 14:35:15,704 {"stage": "database_read", "elapsed_ms": 0.65188}
+2026-12-17 14:35:15,704 {"stage": "cache_fill", "elapsed_ms": 0.001552, "ttl_seconds": 1}
+2026-12-17 14:35:15,704 {"stage": "request_to_response", "elapsed_ms": 1.727471, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:15,707 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+.2026-12-17 14:35:15,709 {"stage": "lock_wait", "elapsed_ms": 0.000641}
+2026-12-17 14:35:15,709 {"stage": "cache_lookup", "elapsed_ms": 0.000951, "result": "MISS"}
+2026-12-17 14:35:15,709 {"stage": "database_read", "elapsed_ms": 0.338118}
+2026-12-17 14:35:15,709 {"stage": "cache_fill", "elapsed_ms": 0.001412, "ttl_seconds": 1}
+2026-12-17 14:35:15,709 {"stage": "request_to_response", "elapsed_ms": 1.157219, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:15,710 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:15,712 {"stage": "lock_wait", "elapsed_ms": 0.001062}
+2026-12-17 14:35:15,712 {"stage": "request_to_response", "elapsed_ms": 1.794909, "method": "PUT", "path": "/api/menu", "status": 404}
+2026-12-17 14:35:15,713 HTTP Request: PUT http://testserver/api/menu "HTTP/1.1 404 Not Found"
+2026-12-17 14:35:15,715 {"stage": "lock_wait", "elapsed_ms": 0.294162}
+2026-12-17 14:35:15,715 {"stage": "cache_lookup", "elapsed_ms": 0.001232, "result": "HIT"}
+2026-12-17 14:35:15,715 {"stage": "request_to_response", "elapsed_ms": 1.050249, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:15,715 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:15,717 {"stage": "request_to_response", "elapsed_ms": 0.6787, "method": "PUT", "path": "/api/menu", "status": 422}
+2026-12-17 14:35:15,717 HTTP Request: PUT http://testserver/api/menu "HTTP/1.1 422 Unprocessable Entity"
+.2026-12-17 14:35:15,718 {"stage": "lock_wait", "elapsed_ms": 0.000441}
+2026-12-17 14:35:15,718 {"stage": "cache_lookup", "elapsed_ms": 0.000871, "result": "MISS"}
+2026-12-17 14:35:15,719 {"stage": "database_read", "elapsed_ms": 0.530257}
+2026-12-17 14:35:15,719 {"stage": "cache_fill", "elapsed_ms": 0.001292, "ttl_seconds": 1}
+2026-12-17 14:35:15,719 {"stage": "request_to_response", "elapsed_ms": 1.065722, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:15,720 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:15,721 {"stage": "lock_wait", "elapsed_ms": 0.000771}
+2026-12-17 14:35:15,724 {"stage": "database_write_commit", "elapsed_ms": 2.6548}
+2026-12-17 14:35:15,724 {"stage": "cache_invalidation", "elapsed_ms": 0.001532}
+2026-12-17 14:35:15,724 {"stage": "request_to_response", "elapsed_ms": 3.414924, "method": "PUT", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:15,725 HTTP Request: PUT http://testserver/api/menu "HTTP/1.1 200 OK"
+2026-12-17 14:35:15,726 {"stage": "lock_wait", "elapsed_ms": 0.000661}
+2026-12-17 14:35:15,726 {"stage": "cache_lookup", "elapsed_ms": 0.000831, "result": "MISS"}
+2026-12-17 14:35:15,726 {"stage": "database_read", "elapsed_ms": 0.31938}
+2026-12-17 14:35:15,726 {"stage": "cache_fill", "elapsed_ms": 0.001301, "ttl_seconds": 1}
+2026-12-17 14:35:15,727 {"stage": "request_to_response", "elapsed_ms": 0.958511, "method": "GET", "path": "/api/menu", "status": 200}
+2026-12-17 14:35:15,728 HTTP Request: GET http://testserver/api/menu "HTTP/1.1 200 OK"
+.
+----------------------------------------------------------------------
+Ran 4 tests in 1.253s
+
+OK
